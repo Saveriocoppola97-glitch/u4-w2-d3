@@ -17,8 +17,8 @@ public class Main {
 
     List<Customer> clienti = new ArrayList<>();
 
-    clienti.add(new Customer(1L, "Mario Rossi", 1));
-    clienti.add(new Customer(2L, "Luigi Bianchi", 2));
+    clienti.add(new Customer(1L, "Saverio Casabianca", 1));
+    clienti.add(new Customer(2L, "Brandon Casabianca", 2));
 
     System.out.println("Libri costosi:");
 
