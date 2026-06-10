@@ -1,24 +1,31 @@
-package com.esercizio.catalog.entities;
+package entities;
 
 public class Prodotti {
+
+    private Long id;
     private String name;
     private String category;
     private Double price;
 
-    // COSTRUTTORE
-    public Prodotti(String name, String category, Double price) {
+    public Prodotti(Long id, String name, String category, Double price) {
+        this.id = id;
         this.name = name;
         this.category = category;
         this.price = price;
     }
 
-    // Metodi Get
+    public Long getId() {
+        return id;
+    }
+
     public String getName() {
         return name;
     }
+
     public String getCategory() {
         return category;
     }
+
     public Double getPrice() {
         return price;
     }
@@ -26,7 +33,8 @@ public class Prodotti {
     @Override
     public String toString() {
         return "Product{" +
-                "name='" + name + '\'' +
+                "id=" + id +
+                ", name='" + name + '\'' +
                 ", category='" + category + '\'' +
                 ", price=" + price +
                 '}';
